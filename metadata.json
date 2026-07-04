@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Surprise",
+  "description": "A beautiful, premium, and romantic birthday surprise website filled with heartfelt wishes, a custom photo gallery, sweet compliments, cute bucket lists, and magical interactive components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
